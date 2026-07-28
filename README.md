@@ -54,8 +54,8 @@ The project workflow is as follows:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/aarshgupta24/L-R-News-Classifier.git
-cd L-R-News-Classifier
+git clone https://github.com/AravGulati/Leftist-vs-Rightist-news-Bias-Detector.git
+cd Leftist-vs-Rightist-news-Bias-Detector
 ```
 
 ### Install Dependencies
